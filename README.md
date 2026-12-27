@@ -1,4 +1,4 @@
-##Compiling:
+#Compiling:
 You must use QTCreator to compile for android, linux, or windows. It has been tested on the AYN THOR and GALAXY S22+
 This App supports up to 127 custom samples, or an INFINITE number if you are locally using any samples.
 This supports SOUNDFONTS.
